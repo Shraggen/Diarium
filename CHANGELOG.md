@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.3.2](https://github.com/Shraggen/Diarium/compare/v0.3.1...v0.3.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump agp from 9.5.1 to 9.5.2 ([#79](https://github.com/Shraggen/Diarium/issues/79)) ([b9fbb5e](https://github.com/Shraggen/Diarium/commit/b9fbb5eae2ca797acaa6edb2e58b09569a3850ad))
+* **deps:** bump com.google.devtools.ksp from 2.3.13 to 2.3.14 ([#77](https://github.com/Shraggen/Diarium/issues/77)) ([e03715f](https://github.com/Shraggen/Diarium/commit/e03715fc004e2190206c98e6406f2d82484d6067))
+* **deps:** bump gradle-wrapper from 9.9.1 to 9.9.2 ([#76](https://github.com/Shraggen/Diarium/issues/76)) ([a579748](https://github.com/Shraggen/Diarium/commit/a5797480f8d745bf0cb4c1adba246d63e6d18776))
+* **deps:** bump org.cyclonedx.bom from 3.6.0 to 3.6.1 ([#80](https://github.com/Shraggen/Diarium/issues/80)) ([d1abb64](https://github.com/Shraggen/Diarium/commit/d1abb64eb8196d7f87a7dcb00fcce45b71370647))
+* **deps:** bump org.jetbrains.compose.material3:material3 from 1.13.0-beta02 to 1.13.0-rc01 ([#78](https://github.com/Shraggen/Diarium/issues/78)) ([0056615](https://github.com/Shraggen/Diarium/commit/0056615cde80dc8a7585938bc14029b184976c0f))
+
 ## [0.3.1](https://github.com/Shraggen/Diarium/compare/v0.3.0...v0.3.1) (2026-11-17)
 
 
