@@ -2,7 +2,7 @@
 # JDK that Gradle provisions for compilation and tests; keep in sync with
 # gradle/gradle-daemon-jvm.properties.
 jdk = "21"
-agp = "9.5.2"
+agp = "9.5.3"
 android-compileSdk = "37"
 android-compileSdkMinor = "1"
 android-minSdk = "26"
@@ -14,7 +14,7 @@ konsist = "0.18.1"
 kotlin = "2.4.0"
 kotlinx-coroutines = "1.11.0"
 ktor = "3.6.2"
-material3 = "1.13.0-rc01"
+material3 = "1.13.0"
 detekt = "1.23.8"
 llamatik = "1.10.1"
 room = "2.8.5"
