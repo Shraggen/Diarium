@@ -15,5 +15,11 @@ updates:
     commit-message:
       prefix: "fix"
       include: "scope"
+    # One weekly PR for all Gradle updates: separate PRs each rewrite the same
+    # lockfiles and conflict with each other when merged one after another.
+    groups:
+      gradle-dependencies:
+        patterns:
+          - "*"
     ignore:
       - dependency-name: "org.jetbrains.kotlin*"
