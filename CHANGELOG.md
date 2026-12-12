@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.3](https://github.com/Shraggen/Diarium/compare/v0.3.2...v0.3.3) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** bump agp from 9.5.2 to 9.5.3 ([#86](https://github.com/Shraggen/Diarium/issues/86)) ([476b339](https://github.com/Shraggen/Diarium/commit/476b339867ca081b9c02151f4d9974e2ba2671b4))
+* **deps:** bump com.google.devtools.ksp from 2.3.14 to 2.3.15 in the gradle-dependencies group ([#89](https://github.com/Shraggen/Diarium/issues/89)) ([ef0db12](https://github.com/Shraggen/Diarium/commit/ef0db12a95fb194abd606c5d5fddff7f4c4f9ded))
+* **deps:** bump composeMultiplatform from 1.12.2 to 1.13.0 ([#83](https://github.com/Shraggen/Diarium/issues/83)) ([e4a33ce](https://github.com/Shraggen/Diarium/commit/e4a33ce45898be67d3adf6327faa44100150aea8))
+* **deps:** bump gradle-wrapper from 9.9.2 to 9.9.3 ([#82](https://github.com/Shraggen/Diarium/issues/82)) ([d4cb1a6](https://github.com/Shraggen/Diarium/commit/d4cb1a6aea6b3954fdf73019cde74c52c19a8d90))
+* **deps:** bump io.ktor.plugin from 3.6.1 to 3.6.2 ([#84](https://github.com/Shraggen/Diarium/issues/84)) ([e957c1d](https://github.com/Shraggen/Diarium/commit/e957c1d9feb32281999ff7543217e2e99f743a41))
+* **deps:** bump org.jetbrains.compose.material3:material3 from 1.13.0-rc01 to 1.13.0 ([#85](https://github.com/Shraggen/Diarium/issues/85)) ([0d74d53](https://github.com/Shraggen/Diarium/commit/0d74d53fbef975760a375b36bcf9958e80102659))
+
 ## [0.3.2](https://github.com/Shraggen/Diarium/compare/v0.3.1...v0.3.2) (2026-12-01)
 
 
